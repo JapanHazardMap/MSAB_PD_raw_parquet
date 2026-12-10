@@ -1,0 +1,38 @@
+{
+  "config": {
+    "excludeMergePMTiles": false,
+    "excludePublicRepo": false,
+    "excludeGitHubReleases": false,
+    "excludeCatalogJson": false,
+    "excludeViewerData": false,
+    "excludeGitManagement": true
+  },
+  "history": [
+    {
+      "timestamp": "2026-12-09T05:57:39.583+09:00",
+      "bytes": 654039044
+    },
+    {
+      "timestamp": "2026-12-09T11:37:08.490+09:00",
+      "bytes": 654039044
+    },
+    {
+      "timestamp": "2026-12-09T11:50:46.558+09:00",
+      "bytes": 654039044
+    },
+    {
+      "timestamp": "2026-12-09T13:19:48.761+09:00",
+      "bytes": 654672078
+    }
+  ],
+  "history_limit": 10,
+  "over1GB": false,
+  "splitTier": "national",
+  "region_blocks": {},
+  "paths": {},
+  "JsonInformation": {
+    "fileName": "paths.config.json",
+    "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\MSAB_PD_raw_parquet\\paths.config.json"
+  },
+  "pagedDatasets": {}
+}
